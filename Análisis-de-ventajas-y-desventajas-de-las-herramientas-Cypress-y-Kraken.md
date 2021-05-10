@@ -1,4 +1,4 @@
-#Cypress
+# Cypress
 
 |Pros|
 |-|
@@ -10,7 +10,7 @@
 |Curva de aprendizaje alta.|
 |Consumo de recursos de la máquina.|
 
-#Kraken
+# Kraken
 
 |Pros|
 |-|
